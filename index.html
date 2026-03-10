@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="header-logo">
+            <a href="#">
+                <img src="assets/images/logo.svg" alt="">
+            </a>
+        </div>
+        <div class="header-units">
+            <ul>
+                <li>
+                    <img src="assets/images/icon-units.svg" alt="">
+                    Units
+                    <img src="assets/images/icon-dropdown.svg" alt="">
+                    <div class="drop-menu">
+                        <ul>
+                            <li>Switch to Imperial</li>
+                            <li class="category">Temperature</li>
+                            <li class="selected-unit">Celsius (°C)
+                                <img src="assets/images/icon-checkmark.svg" alt="">
+                            </li>
+                            <li class="nonselected-unit">Fahrenheit (°F)
+                                <img src="assets/images/icon-checkmark.svg" alt="">
+                            </li>
+                            <li class="category">Wind Speed</li>
+                            <li class="selected-unit">km/h
+                                <img src="assets/images/icon-checkmark.svg" alt="">
+                            </li>
+                            <li class="nonselected-unit">mph
+                                <img src="assets/images/icon-checkmark.svg" alt="">
+                            </li>
+                            <li class="category">Precipitation</li>
+                            <li class="selected-unit">Millimeters (mm)
+                                <img src="assets/images/icon-checkmark.svg" alt="">
+                            </li>
+                            <li class="nonselected-unit">Inches (in)
+                                <img src="assets/images/icon-checkmark.svg" alt="">
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="hows"><h1>How's the sky looking today?</h1></div>
+
+    <div class="search">
+        <div class="search-bar">
+            <input type="text" placeholder="Search for a place...">
+        </div>
+        <div class="search-btn">
+            <button>
+                Search
+            </button>
+        </div>
+    </div>
+
+    <div class="all-weather">
+        <div class="bento main-weather" style="grid-area: box-1;">
+            <img src="assets/images/bg-today-large.png" alt="">
+            
+            <div class="text-weather">
+                <div class="country-date">
+                    <p style="font-weight: bolder;">Cairo, Egypt</p>
+                    <p style="font-weight: lighter;">Tuesday, March 10, 2026</p>
+                </div>
+                <div class="condition-degree">
+                    <img src="assets/images/icon-sunny.webp" alt="">
+                    <p>20°</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bento hourly-weather" style="grid-area: box-2;">
+            <div class="hourly-header">
+                <p>Hourly Forecast</p>
+                <select name="hourly-day" id="hourly-day">
+                    <option value="Saturday">Saturday</option>
+                    <option value="Sunday">Sunday</option>
+                    <option value="Monday">Monday</option>
+                    <option value="Tuesday">Tuesday</option>
+                    <option value="Wednesday">Wednesday</option>
+                    <option value="Thursday">Thursday</option>
+                    <option value="Friday">Friday</option>
+                </select>
+            </div>
+            <div class="hourly-hours">
+                <div class="hour-div">
+                    <div class="hour">
+                        <img src="assets/images/icon-fog.webp" alt="">
+                        <p>3 PM</p>
+                    </div>
+                    <div class="hourly-degree">
+                        <p>20°</p>
+                    </div>
+                </div>
+                <div class="hour-div">
+                    <div class="hour">
+                        <img src="assets/images/icon-overcast.webp" alt="">
+                        <p>4 PM</p>
+                    </div>
+                    <div class="hourly-degree">
+                        <p>18°</p>
+                    </div>
+                </div>
+                <div class="hour-div">
+                    <div class="hour">
+                        <img src="assets/images/icon-overcast.webp" alt="">
+                        <p>5 PM</p>
+                    </div>
+                    <div class="hourly-degree">
+                        <p>18°</p>
+                    </div>
+                </div>
+                <div class="hour-div">
+                    <div class="hour">
+                        <img src="assets/images/icon-overcast.webp" alt="">
+                        <p>6 PM</p>
+                    </div>
+                    <div class="hourly-degree">
+                        <p>18°</p>
+                    </div>
+                </div>
+                <div class="hour-div">
+                    <div class="hour">
+                        <img src="assets/images/icon-overcast.webp" alt="">
+                        <p>7 PM</p>
+                    </div>
+                    <div class="hourly-degree">
+                        <p>18°</p>
+                    </div>
+                </div>
+                <div class="hour-div">
+                    <div class="hour">
+                        <img src="assets/images/icon-overcast.webp" alt="">
+                        <p>8 PM</p>
+                    </div>
+                    <div class="hourly-degree">
+                        <p>18°</p>
+                    </div>
+                </div>
+                <div class="hour-div">
+                    <div class="hour">
+                        <img src="assets/images/icon-overcast.webp" alt="">
+                        <p>9 PM</p>
+                    </div>
+                    <div class="hourly-degree">
+                        <p>18°</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bento feels-weather lil" style="grid-area: box-3;">
+            <p>Feels Like</p>
+            <span>18°</span>
+        </div>
+        <div class="bento humidity-weather lil" style="grid-area: box-4;">
+            <p>Humidity</p>
+            <span>46%</span>
+        </div>
+        <div class="bento wind-weather lil" style="grid-area: box-5;">
+            <p>Wind</p>
+            <span>14 km/h</span>
+        </div>
+        <div class="bento precip-weather lil" style="grid-area: box-6;">
+            <p>Precipitation</p>
+            <span>0 mm</span>
+        </div>
+        <div class="bento daily-weather" style="grid-area: box-7;">
+            <p>Daily Forecast</p>
+            <div class="daily-cards">
+                <div class="card">
+                    <p>Tue</p>
+                    <img src="assets/images/icon-partly-cloudy.webp" alt="">
+                    <div class="minmax-degree">
+                        <p>20°</p>
+                        <p>14°</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <p>Wed</p>
+                    <img src="assets/images/icon-partly-cloudy.webp" alt="">
+                    <div class="minmax-degree">
+                        <p>20°</p>
+                        <p>14°</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <p>Thu</p>
+                    <img src="assets/images/icon-partly-cloudy.webp" alt="">
+                    <div class="minmax-degree">
+                        <p>20°</p>
+                        <p>14°</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <p>Fri</p>
+                    <img src="assets/images/icon-partly-cloudy.webp" alt="">
+                    <div class="minmax-degree">
+                        <p>20°</p>
+                        <p>14°</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <p>Sat</p>
+                    <img src="assets/images/icon-partly-cloudy.webp" alt="">
+                    <div class="minmax-degree">
+                        <p>20°</p>
+                        <p>14°</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <p>Sun</p>
+                    <img src="assets/images/icon-partly-cloudy.webp" alt="">
+                    <div class="minmax-degree">
+                        <p>20°</p>
+                        <p>14°</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <p>Mon</p>
+                    <img src="assets/images/icon-partly-cloudy.webp" alt="">
+                    <div class="minmax-degree">
+                        <p>20°</p>
+                        <p>14°</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

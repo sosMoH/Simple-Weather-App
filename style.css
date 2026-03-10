@@ -1,0 +1,291 @@
+@font-face {
+  font-family: 'Bricolage Grotesque'; /* Name you'll use in other CSS rules */
+  src: url('assets/fonts/Bricolage_Grotesque/BricolageGrotesque-VariableFont_opsz\,wdth\,wght.ttf');}
+@font-face {
+  font-family: 'DM Sans'; /* Name you'll use in other CSS rules */
+  src: url('assets/fonts/DM_Sans/DMSans-VariableFont_opsz\,wght.ttf');}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #02012B;
+    color: #FBFCFC;
+    font-family: 'DM Sans';
+}
+
+.header{
+    margin: 50px 100px 0px 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-units ul{
+    background-color: #2F2F49;
+    padding: 10px 12px;
+    border-radius: 10px;
+    list-style: none;
+    display: inline-block;
+}
+.header-units ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.drop-menu{
+    display: none;
+}
+.header-units ul li:hover .drop-menu{
+    display: block;
+    position: absolute;
+    margin-top: 470px;
+    margin-left: -100px;
+}
+.header-units ul li:hover .drop-menu ul{
+    background-color: #25253F;
+    display: block;
+    margin: 10px;
+}
+.header-units ul li:hover .drop-menu ul li{
+    width: 150px;
+    padding: 10px;
+    font-weight: lighter;
+}
+
+.category{
+    border-top: 1px solid #393955;
+    color: #8C8CA0;
+    font-size: small;
+}
+
+/* When Switching Classes Selected have lighter BG and tick mark */
+.nonselected-unit img{
+    display: none;
+}
+.selected-unit{
+    background-color: #2F2F49;
+    border-radius: 10px;
+    justify-content: space-between;
+}
+.selected-unit img{
+    display: block;
+}
+
+.hows{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hows h1{
+    font-family: 'Bricolage Grotesque';
+    font-size: 46px;
+}
+
+.search{
+    display: grid;
+    grid-template-columns: 370px 100px;
+    gap: 0em;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+.search-bar{
+    /* background-color: #2F2F49; */
+    margin: 10px 100px;
+    padding: 20px;
+}
+.search-bar input{
+    background-color: #2F2F49;
+    background-image: url(/assets/images/icon-search.svg);
+    background-repeat: no-repeat;
+    background-position: 16px center;
+    padding: 12px 16px 12px 48px;
+    border: none;
+    border-radius: 8px;
+    color: #FBFCFC;
+    font-size: 16px;
+    width: 300px;
+    outline: none;
+}
+.search-bar input::placeholder{
+    color: #D1CFE4;
+}
+
+.search-btn{
+    /* background-color: red; */
+}
+.search-btn button{
+    border: none;
+    padding: 12px 20px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: #4657D9;
+    color: #FFFFFF;
+}
+.search-btn button:active{
+    background-color: #2C1B9D;
+}
+
+
+.all-weather{
+    display: grid;
+    max-width: 1100px; 
+    margin: 0 auto;
+    gap: 20px;
+    justify-content: center;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 250px 120px 220px;
+    grid-template-areas: 
+        "box-1 box-1 box-1 box-1 box-2 box-2"
+        "box-3 box-4 box-5 box-6 box-2 box-2"
+        "box-7 box-7 box-7 box-7 box-2 box-2";
+}
+.bento{
+    background-color: #252540; 
+    border-radius: 24px; /* Essential for the Bento Grid aesthetic */
+    overflow: hidden; /* Ensures anything inside the box respects the rounded corners */
+}
+
+.main-weather{
+    display: grid;
+    place-items: center;
+}
+.main-weather img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* grid-column: 1/2;
+    grid-row: 1/2; */
+    grid-area: 1 / 1;
+}
+
+.text-weather{
+    grid-area: 1 / 1;
+    z-index: 1;
+    /* grid-column: 1/2;
+    grid-row: 1/2; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 40px;
+}
+.country-date{
+    font-size: 22px;
+    padding: 0;
+    margin: 0;
+}
+.country-date p{
+margin: 0;
+padding: 0;
+padding-top: 10px;
+}
+
+.condition-degree{
+    display: flex;
+    align-items: center;
+}
+.condition-degree p{
+    font-family: 'DM Sans';
+    font-weight: bold;
+    font-style: italic;
+    font-size: 90px;
+    padding: 0;
+    margin: 0;
+}
+.condition-degree img{
+    width: 120px;
+}
+
+.hourly-header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+}
+
+
+#hourly-day {
+    background-color: #3C3A5F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.hourly-hours{
+    display: grid;
+    grid-auto-rows: 70px;
+    gap: 0px;
+}
+.hour-div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #2F2F49;
+    border-radius: 10px;
+    padding: 0 10px;
+    margin: 10px;
+}
+.hour{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100px;
+}
+.hour p{
+    font-size: 18px;
+    padding: 0;
+}
+.hourly-hours img{
+    width: 35px;
+    padding: 0;
+}
+.hourly-degree p{
+    font-size: 16px;
+    padding: 0;
+}
+
+.lil{
+    padding: 0px 20px;
+}
+.lil p{
+    font-weight: lighter;
+    font-size: 20px;
+    padding-bottom: 0;
+}
+.lil span{
+    font-size: 32px;
+    padding-bottom: 0;
+    margin: 0;
+}
+
+.daily-weather{
+    background-color: #02012B;
+}
+
+
+.daily-cards{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    background-color: #252540;
+    padding: 5px 10px;
+    text-align: center;
+    width: 80px;
+    border-radius: 20px;
+}
+.card img{
+    width: 70px;
+}
+.minmax-degree{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
